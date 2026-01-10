@@ -17,7 +17,7 @@ struct Parameters {
 
 
 const SIMULATION_PARAMETERS: SimulationParameters  = SimulationParameters{
-    time_steps: 00_000,
+    time_steps: 10_000_000,
     buy_order_probability: 0.5
 };
 
